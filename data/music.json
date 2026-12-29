@@ -6,14 +6,19 @@
       "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
     },
     {
-      "name": "BBHF",
-      "image": "https://i.scdn.co/image/ab67616100005174b4fff3e76f467aee68c35b03",
-      "url": "https://open.spotify.com/artist/5gEQL7osnggthis6rBwYoY"
-    },
-    {
       "name": "RADWIMPS",
       "image": "https://i.scdn.co/image/ab6761610000517461c979f8a7cdfe8fa2e8e909",
       "url": "https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7"
+    },
+    {
+      "name": "The Weeknd",
+      "image": "https://i.scdn.co/image/ab6761610000517489d3ba07127dd8c954bcb70f",
+      "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+    },
+    {
+      "name": "Shashwat Sachdev",
+      "image": "https://i.scdn.co/image/ab6761610000517454f120e72388f1c5c3aa3edd",
+      "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
     },
     {
       "name": "Kendrick Lamar",
@@ -21,22 +26,44 @@
       "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
     },
     {
-      "name": "The Weeknd",
-      "image": "https://i.scdn.co/image/ab67616100005174c1719ac9e6a75c1c25835018",
-      "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+      "name": "Eminem",
+      "image": "https://i.scdn.co/image/ab67616100005174a00b11c129b27a88fc72f36b",
+      "url": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
     },
     {
-      "name": "JAŸ-Z",
-      "image": "https://i.scdn.co/image/ab6761610000517473de139b5475bf01f2bff759",
-      "url": "https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB"
+      "name": "WizTheMc",
+      "image": "https://i.scdn.co/image/ab67616100005174709e4f01ef54614b9033e74c",
+      "url": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
     },
     {
-      "name": "KR$NA",
-      "image": "https://i.scdn.co/image/ab6761610000517433a750f4e8264286af8e751a",
-      "url": "https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t"
+      "name": "A.R. Rahman",
+      "image": "https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c",
+      "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+    },
+    {
+      "name": "EsDeeKid",
+      "image": "https://i.scdn.co/image/ab67616100005174fe6d53e126b70d1c2594b434",
+      "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
+    },
+    {
+      "name": "Pritam",
+      "image": "https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca",
+      "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
     }
   ],
   "tracks": [
+    {
+      "name": "発狂",
+      "sub": "minako",
+      "image": "https://i.scdn.co/image/ab67616d00001e02bd720317582c96a19e03bdb6",
+      "url": "https://open.spotify.com/track/1BgHZOruCMnqhSPTZZRhS2"
+    },
+    {
+      "name": "Cry For Me",
+      "sub": "The Weeknd",
+      "image": "https://i.scdn.co/image/ab67616d00001e02de79f330bc297af3fae736da",
+      "url": "https://open.spotify.com/track/3AWDeHLc88XogCaCnZQLVI"
+    },
     {
       "name": "スパークル",
       "sub": "RADWIMPS",
@@ -44,10 +71,34 @@
       "url": "https://open.spotify.com/track/1HdqMIGjLm8wkL4vWDcFPm"
     },
     {
-      "name": "FATHER (feat. Travis Scott)",
-      "sub": "Kanye West, Ye, Travis Scott",
-      "image": "https://i.scdn.co/image/ab67616d00001e0295184f6a953569b683ca9a0d",
-      "url": "https://open.spotify.com/track/5pfn68duSmBKo4FhYknOms"
+      "name": "Starboy",
+      "sub": "The Weeknd, Daft Punk",
+      "image": "https://i.scdn.co/image/ab67616d00001e024718e2b124f79258be7bc452",
+      "url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB"
+    },
+    {
+      "name": "Hell Of A Life",
+      "sub": "Kanye West",
+      "image": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+      "url": "https://open.spotify.com/track/3rCNmRonlHN1TXQLcG3dSk"
+    },
+    {
+      "name": "なんでもないや - movie ver.",
+      "sub": "RADWIMPS",
+      "image": "https://i.scdn.co/image/ab67616d00001e02a0abdc8306966fee2e9076b2",
+      "url": "https://open.spotify.com/track/3SMpsXpVrFju2OUzFtJPws"
+    },
+    {
+      "name": "Safar",
+      "sub": "Bayaan, Sherazam",
+      "image": "https://i.scdn.co/image/ab67616d00001e02dace28f8bd8585a21fc58088",
+      "url": "https://open.spotify.com/track/51Ggv32i87ei9RYT0mkcVY"
+    },
+    {
+      "name": "All Of The Lights",
+      "sub": "Kanye West",
+      "image": "https://i.scdn.co/image/ab67616d00001e02d9194aa18fa4c9362b47464f",
+      "url": "https://open.spotify.com/track/22L7bfCiAkJo5xGSQgmiIO"
     },
     {
       "name": "Heartless",
@@ -60,42 +111,6 @@
       "sub": "Kanye West, Chris Martin",
       "image": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
       "url": "https://open.spotify.com/track/4iz9lGMjU1lXS51oPmUmTe"
-    },
-    {
-      "name": "I Am A God",
-      "sub": "Kanye West",
-      "image": "https://i.scdn.co/image/ab67616d00001e021dacfbc31cc873d132958af9",
-      "url": "https://open.spotify.com/track/0HMCdlOPJkAGlB0MlSWIcO"
-    },
-    {
-      "name": "真夜中のダンス",
-      "sub": "BBHF",
-      "image": "https://i.scdn.co/image/ab67616d00001e02ee1526fa7e28cb47fe58332d",
-      "url": "https://open.spotify.com/track/3sf7FfGceze6s4vkfXjMij"
-    },
-    {
-      "name": "Stronger",
-      "sub": "Kanye West",
-      "image": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
-      "url": "https://open.spotify.com/track/0j2T0R9dR9qdJYsB7ciXhf"
-    },
-    {
-      "name": "No Church In The Wild",
-      "sub": "JAŸ-Z, Kanye West, Frank Ocean, THE-DREAM",
-      "image": "https://i.scdn.co/image/ab67616d00001e0252e61456aa4995ba48d94e30",
-      "url": "https://open.spotify.com/track/7r6PigmGzlB3YPB7wvBBbi"
-    },
-    {
-      "name": "Black Skinhead",
-      "sub": "Kanye West",
-      "image": "https://i.scdn.co/image/ab67616d00001e021dacfbc31cc873d132958af9",
-      "url": "https://open.spotify.com/track/722tgOgdIbNe3BEyLnejw4"
-    },
-    {
-      "name": "SHUTDOWN",
-      "sub": "Seedhe Maut",
-      "image": "https://i.scdn.co/image/ab67616d00001e026dd7c0c8c3d4c9f26ad8dc42",
-      "url": "https://open.spotify.com/track/0Z5S4yrNQHLA4qqpz4ZSYy"
     }
   ]
 }
