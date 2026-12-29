@@ -27,21 +27,31 @@ jobs:
         run: node scripts/sync-notion.mjs
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
           ALLOW_SHRINK: ${{ inputs.allow_shrink && '1' || '' }}
+      - name: Read Spotify and write data/music.json
+        if: ${{ !cancelled() }}
+        run: node scripts/sync-spotify.mjs
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
       - name: Read MyAnimeList and write data/anime.json
+        if: ${{ !cancelled() }}
         run: node scripts/sync-mal.mjs
         env:
           MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
           ALLOW_SHRINK: ${{ inputs.allow_shrink && '1' || '' }}
         continue-on-error: true
       - name: Save changes
+        if: ${{ !cancelled() }}
         run: |
           if [ -n "$(git status --porcelain data)" ]; then
             git config user.name "cinema-sync[bot]"
             git config user.email "actions@users.noreply.github.com"
             git add data
-            git commit -m "Sync from Notion"
+            git commit -m "Sync from Notion, Spotify, and MyAnimeList"
             git push
           else
-            echo "No changes in Notion."
+            echo "No changes."
           fi
