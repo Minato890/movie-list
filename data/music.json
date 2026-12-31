@@ -53,16 +53,16 @@
   ],
   "tracks": [
     {
-      "name": "発狂",
-      "sub": "minako",
-      "image": "https://i.scdn.co/image/ab67616d00001e02bd720317582c96a19e03bdb6",
-      "url": "https://open.spotify.com/track/1BgHZOruCMnqhSPTZZRhS2"
-    },
-    {
       "name": "スパークル",
       "sub": "RADWIMPS",
       "image": "https://i.scdn.co/image/ab67616d00001e021b70a19a834b7f15d33fe523",
       "url": "https://open.spotify.com/track/1HdqMIGjLm8wkL4vWDcFPm"
+    },
+    {
+      "name": "発狂",
+      "sub": "minako",
+      "image": "https://i.scdn.co/image/ab67616d00001e02bd720317582c96a19e03bdb6",
+      "url": "https://open.spotify.com/track/1BgHZOruCMnqhSPTZZRhS2"
     },
     {
       "name": "Cry For Me",
