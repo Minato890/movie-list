@@ -1,14 +1,14 @@
 {
   "artists": [
     {
-      "name": "Kanye West",
-      "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a",
-      "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
-    },
-    {
       "name": "RADWIMPS",
       "image": "https://i.scdn.co/image/ab6761610000517461c979f8a7cdfe8fa2e8e909",
       "url": "https://open.spotify.com/artist/1EowJ1WwkMzkCkRomFhui7"
+    },
+    {
+      "name": "Kanye West",
+      "image": "https://i.scdn.co/image/ab676161000051746e835a500e791bf9c27a422a",
+      "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
     },
     {
       "name": "The Weeknd",
@@ -31,14 +31,14 @@
       "url": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
     },
     {
-      "name": "WizTheMc",
-      "image": "https://i.scdn.co/image/ab67616100005174709e4f01ef54614b9033e74c",
-      "url": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
-    },
-    {
       "name": "A.R. Rahman",
       "image": "https://i.scdn.co/image/ab67616100005174b19af0ea736c6228d6eb539c",
       "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+    },
+    {
+      "name": "WizTheMc",
+      "image": "https://i.scdn.co/image/ab67616100005174709e4f01ef54614b9033e74c",
+      "url": "https://open.spotify.com/artist/3ebS2RuCq8QeLyndUDmgB5"
     },
     {
       "name": "EsDeeKid",
