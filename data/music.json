@@ -21,6 +21,11 @@
       "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
     },
     {
+      "name": "YOASOBI",
+      "image": "https://i.scdn.co/image/ab67616100005174192be4e9b455c2d5dd5dfe09",
+      "url": "https://open.spotify.com/artist/64tJ2EAv1R6UaZqc4iOCyj"
+    },
+    {
       "name": "Kendrick Lamar",
       "image": "https://i.scdn.co/image/ab6761610000517439ba6dcd4355c03de0b50918",
       "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
@@ -44,11 +49,6 @@
       "name": "EsDeeKid",
       "image": "https://i.scdn.co/image/ab67616100005174fe6d53e126b70d1c2594b434",
       "url": "https://open.spotify.com/artist/0EyhkwP3UnwGFBy6xwKjSy"
-    },
-    {
-      "name": "Pritam",
-      "image": "https://i.scdn.co/image/ab67616100005174cb6926f44f620555ba444fca",
-      "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
     }
   ],
   "tracks": [
@@ -107,10 +107,10 @@
       "url": "https://open.spotify.com/track/4EWCNWgDS8707fNSZ1oaA5"
     },
     {
-      "name": "Homecoming",
-      "sub": "Kanye West, Chris Martin",
-      "image": "https://i.scdn.co/image/ab67616d00001e0226f7f19c7f0381e56156c94a",
-      "url": "https://open.spotify.com/track/4iz9lGMjU1lXS51oPmUmTe"
+      "name": "Popular Monster",
+      "sub": "Falling In Reverse",
+      "image": "https://i.scdn.co/image/ab67616d00001e02cd850819595472eae0c06f66",
+      "url": "https://open.spotify.com/track/4myFsmx2v6znDOJfn3IkbD"
     }
   ]
 }
